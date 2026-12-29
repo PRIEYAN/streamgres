@@ -116,6 +116,8 @@
 
 mod columns;
 mod engine;
+#[cfg(test)]
+mod filter_bench;
 mod frames;
 mod index;
 mod multi;
